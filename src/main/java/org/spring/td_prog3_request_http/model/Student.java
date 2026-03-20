@@ -7,9 +7,10 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
+
 public class Student {
     private String references;
     private String name;
     private String lastName;
-    private int Age;
+    private Integer age;
 }
